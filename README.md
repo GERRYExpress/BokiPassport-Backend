@@ -13,4 +13,4 @@ README.md (team info, repo URLs, deployment URLs)
 
 ## Deployment Link
 Deployed on **Azure VM**  
-Link: https://20-191-146-137.sslip.io/
+Link: ~~https://20-191-146-137.sslip.io/~~
